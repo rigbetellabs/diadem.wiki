@@ -1,7 +1,7 @@
 
 
 
-![diadem Logo](https://github.com/rigbetellabs/diadem/blob/ros2-humble/img/logo.png)
+![diadem Logo](https://github.com/rigbetellabs/rbl_docs/blob/main/img/logo.png)
 
 <div align="center">
 
